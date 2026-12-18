@@ -1,0 +1,5 @@
+Link za povratak na vrh stranice u podnožju
+Ugrađen YouTube trejler filma uz filmsku recenziju na stranici projekti
+Direktan mailto link za slanje e-maila na kontakt stranici
+Dugme za brisanje unesenog sadržaja u kontakt formi
+Vanjski link ka web stranici Filozofskog fakulteta UNSA

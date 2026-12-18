@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selsebila Medić | Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+
+    <header>
+        <a href="index.html">Selsebila Medić</a>
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti i Blog</a></li>
+                <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontakt</h1>
+        <p>
+            Otvorena sam za saradnju na projektima iz oblasti digitalizacije kulturne baštine, arhivistike, istraživanja, medijske pismenosti i pisanja kritika. Pošaljite poruku putem obrasca ili me kontaktirajte direktno.
+        </p>
+
+        <!-- KOMPONENTA: KONTAKT OBRAZAC -->
+        <section class="kontakt-forma">
+            <h2>Pošaljite poruku</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Podaci za kontakt i poruka</legend>
+                
+                <div>
+                    <label for="ime">Ime i prezime (obavezno):</label>
+                    <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime i prezime" required>
+                </div>
+
+                <div>
+                    <label for="email">E-mail adresa (obavezno):</label>
+                    <input type="email" id="email" name="email" placeholder="vas.email@primjer.ba" required>
+                </div>
+                <div>
+                    <label for="vrsta upita">Vrsta upita:</label>
+                    <select id="vrsta upita" name="vrsta-upita">
+                        <option value="saradnja">Saradnja na projektu</option>
+                        <option value="arhiva-digitalizacija">Arhivistika i digitalizacija</option>
+                        <option value="medijska-pismenost">Medijska pismenost i radionice</option>
+                        <option value="ostalo">Ostalo</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="predmet">Tema poruke:</label>
+                    <input type="text" id="predmet" name="predmet" placeholder="Npr. Saradnja na projektu / Upit">
+                </div>
+
+                <div>
+                    <label for="poruka">Vaša poruka (obavezno):</label>
+                    <textarea id="poruka" name="poruka" rows="6" placeholder="Napišite svoju poruku ovdje..." required></textarea>
+                </div>
+
+                <button type="submit">Pošalji poruku</button>
+                <button type="reset">Obriši polja</button>
+            </form>
+        </section>
+
+        <!-- DIREKTNI KONTAKT I LOKACIJA -->
+        <section class="direktni-kontakt">
+            <h2>Direktni podaci i lokacija</h2>
+            <ul>
+                <li><strong>Lokacija:</strong> Sarajevo, Bosna i Hercegovina</li>
+                <li><strong>Institucija:</strong> Filozofski fakultet Univerziteta u Sarajevu</li>
+                <li><strong>E-mail:</strong> <a href="mailto:selsebila.medic@primjer.ba">selsebila.medic@primjer.ba</a></li>
+                
+            </ul>
+
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=18.4000%2C43.8500%2C18.4260%2C43.8620&amp;layer=mapnik&amp;marker=43.8563%2C18.4131"
+                title="Mapa lokacije: Sarajevo, Bosna i Hercegovina"
+                width="600"
+                height="350"
+                loading="lazy">
+            </iframe>
+        <p>Mapa lokacije</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Selsebila Medić</p>
+        <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="projekti.html">Projekti i Blog</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="#vrh">Nazad na vrh</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
